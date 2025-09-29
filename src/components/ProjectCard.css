@@ -1,0 +1,122 @@
+.project-card {
+  background-color: #0d0d0d; /* dark black background */
+  color: #00ff88; /* bright green text */
+  width: 300px;
+  margin: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #00ff88aa;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #00ff88;
+}
+
+.project-image {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 1rem;
+}
+
+.project-title {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+.project-description {
+  color: #c0ffc0;
+  margin-top: 0.5rem;
+}
+
+.tech-stack {
+  margin-top: 1rem;
+}
+
+.tech-chip {
+  background-color: #001100;
+  color: #00ff88;
+  border: 1px solid #00ff88;
+}
+
+.project-actions {
+  padding: 0.5rem 1rem 1rem 1rem;
+}
+
+.project-btn {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  transition: 0.3s;
+}
+
+.project-btn:hover {
+  background-color: #00ff88;
+  color: #0d0d0d;
+}
+.project-description-black {
+  color: black;
+}
+.project-card {
+  background-color: #0d0d0d; /* dark black background */
+  color: #00ff88; /* default green for elements like chips/buttons */
+  width: 300px;
+  margin: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #00ff88aa;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #00ff88;
+}
+
+.project-image {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 1rem;
+}
+
+/* Title and description now black */
+.project-title {
+  color: #000000; /* black text */
+  font-weight: bold;
+}
+
+.project-description {
+  color: #000000; /* black text */
+  margin-top: 0.5rem;
+}
+
+.tech-stack {
+  margin-top: 1rem;
+}
+
+.tech-chip {
+  background-color: #001100;
+  color: #00ff88;
+  border: 1px solid #00ff88;
+}
+
+.project-actions {
+  padding: 0.5rem 1rem 1rem 1rem;
+}
+
+.project-btn {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  transition: 0.3s;
+}
+
+.project-btn:hover {
+  background-color: #00ff88;
+  color: #0d0d0d;
+}

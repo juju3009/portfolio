@@ -1,0 +1,12 @@
+.projects-container {
+  min-height: 100vh;
+  background-image: url('https://img.freepik.com/premium-vector/green-background-with-green-black-background-with-green-white-image-green-digital-screen-with-green-background_998335-1085.jpg'); /* Replace with your background image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 2rem;
+}
+
+.projects-page {
+  backdrop-filter: blur(5px); /* Optional: adds a blur behind cards for readability */
+}
